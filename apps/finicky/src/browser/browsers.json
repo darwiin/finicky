@@ -12,6 +12,12 @@
     "app_name": "Brave Browser Nightly"
   },
   {
+    "config_dir_relative": "BraveSoftware/Brave-Origin",
+    "id": "com.brave.Browser.origin",
+    "type": "Chromium",
+    "app_name": "Brave Origin"
+  },
+  {
     "config_dir_relative": "Google/Chrome",
     "id": "com.google.Chrome",
     "type": "Chromium",
